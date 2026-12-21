@@ -3,7 +3,7 @@
 
 package:
   name: r-repmis
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 371f8e08f61a2f71d0b1582f170535f8b92b1ea66c328ddb02b1bf984e283f1d
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
